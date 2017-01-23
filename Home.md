@@ -1,4 +1,4 @@
-Welcome to the erudition wiki!
+Welcome to the [**Erudition**](https://github.com/doulos-software/erudition/blob/master/README.md) wiki!
 
 
 This wiki is intended to provide a combination of glossary and bibliography for the study materials in the main repository.
