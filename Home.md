@@ -7,6 +7,6 @@ This wiki is intended to provide a combination of glossary and bibliography for 
 - [Information](Information)
 - [Ontology](Ontology)
 - [Philology](Philology)
-- [Diessemenation](Diessemenation)
+- [Dissemenation](Dissemenation)
 - [Colophon](Colophon)
 - [Rebellion](Rebellion)
